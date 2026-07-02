@@ -7,7 +7,7 @@ Me especializo en el ciclo de vida de desarrollo de software con un enfoque híb
 ---
 
 ### 🚀 Sobre mí:
-- 🛠️ **Desarrollo:** Experto en Java (Spring Boot), React, Python y APIs REST.
+- 🛠️ **Desarrollo:** Desarrollador con experiencia en Java (Spring Boot), React, Python y APIs REST.
 - 🔐 **Hardware:** Integración de soluciones biométricas (Lectores de huella HID).
 - 📐 **Diseño 3D:** Modelado técnico de piezas mecánicas en Autodesk Fusion 360.
 - 🎨 **Multimedia:** Edición de video profesional e identidad visual de marca.
